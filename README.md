@@ -1,5 +1,7 @@
 # Mini Claude
 
+English | [中文](README.zh.md)
+
 <p>
   <img alt="Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-3b82c4?style=flat-square">
   <img alt="Python 3.11 or newer, standard library only" src="https://img.shields.io/badge/Python-3.11%2B%2C%20no%20packages-3a9f6b?style=flat-square">
